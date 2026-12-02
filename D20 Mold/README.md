@@ -1,6 +1,6 @@
 D20 Mold made by me, [molds produced and sponsored by justway.com](https://www.justway.com/)
 
-Simple mold for a D20 silicone mold and retainer for said silicone mold
+Simple mold for a 25 mm D20 silicone mold and retainer for said silicone mold
 
 There is alignment notches in both the silicone mold and mold for the silicone mold, keeps the number patter the same.
 
