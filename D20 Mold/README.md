@@ -25,3 +25,4 @@ Tolerances for my home machine were really tight, .125 mm between printed parts\
 UTR-8100 (translucent) printed exactly as modeled, expect my lacking tolerancing, mold lines go together nicely. -- PLACE WHETHER SILICONE CURED OR NOT --
 UFSH220 parts did warp weirdly a bit, expected that cause of post processing though, also had an oily sheen to it. Keep in mind this. Just looks like the points shrunk more than other parts. -- PLACE WHETHER SILICONE CURED OR NOT --
 
+<img src="https://raw.githubusercontent.com/Gobgob30/Uploading-Projects/refs/heads/master/Eartips-Headphone%20Tip/Renders/Ear%20Tips.jpg" alt="Ear Tips.jpg" height="500" style="display: inline; vertical-align: middle;">
