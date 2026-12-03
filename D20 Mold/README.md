@@ -18,7 +18,7 @@ Standard Number Arrangement, can change this or any other property in the [onsha
 
 - 5x M3 screws, nuts, and washers
 
-### [justway.com] Sponsorship
+### [justway.com](https://www.justway.com/) Sponsorship
 
 Parts were made to expectations. Everything seemed to have been sanded or and blasted in places. The part time was satifactory and I would order from them myself when applicable.
 Tolerances for my home machine were really tight, .125 mm between printed parts\* and nuts/bolts, the parts didn't quite fit, recommend at least .25 mm. \* No tolerance between the mold lines, they were just split with no tolerancing
