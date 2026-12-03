@@ -18,8 +18,10 @@ Standard Number Arrangement, can change this or any other property in the [onsha
 
 - 5x M3 screws, nuts, and washers
 
-### justway.com Sponsorship
+### [justway.com] Sponsorship
 
-HERE IS WHERE I TALK ABOUT THE PARTS MADE BY JUSTWAY.
+Parts were made to expectations. Everything seemed to have been sanded or and blasted in places, not
+Tolerances for my home machine were really tight, .125 mm between printed parts\* and nuts/bolts, the parts didn't quite fit, recommend at least .25 mm. \* No tolerance between the mold lines, they were just split with no tolerancing
+UTR-8100 (translucent) printed exactly as modeled, expect my lacking tolerancing, mold lines go together nicely. -- PLACE WHETHER SILICONE CURED OR NOT --
+UFSH220 parts did warp weirdly a bit, expected that cause of post processing though, also had an oily sheen to it. Keep in mind this. Just looks like the points shrunk more than other parts. -- PLACE WHETHER SILICONE CURED OR NOT --
 
-\<Photo area\>
