@@ -20,7 +20,7 @@ Standard Number Arrangement, can change this or any other property in the [onsha
 
 ### [justway.com] Sponsorship
 
-Parts were made to expectations. Everything seemed to have been sanded or and blasted in places, not
+Parts were made to expectations. Everything seemed to have been sanded or and blasted in places. The part time was satifactory and I would order from them myself when applicable.
 Tolerances for my home machine were really tight, .125 mm between printed parts\* and nuts/bolts, the parts didn't quite fit, recommend at least .25 mm. \* No tolerance between the mold lines, they were just split with no tolerancing
 UTR-8100 (translucent) printed exactly as modeled, expect my lacking tolerancing, mold lines go together nicely. -- PLACE WHETHER SILICONE CURED OR NOT --
 
@@ -30,5 +30,5 @@ UTR-8100 (translucent) printed exactly as modeled, expect my lacking tolerancing
 
 <img src="https://raw.githubusercontent.com/Gobgob30/Uploading-Projects/refs/heads/master/D20%20Mold/Renders/IMG_5866.jpg" alt="Ear Tips.jpg" height="500" style="display: inline; vertical-align: middle;">
 
-UFSH220 parts did warp weirdly a bit, expected that cause of post processing though, also had an oily sheen to it. Keep in mind this. Just looks like the points shrunk more than other parts. Silicone cured perfectly off rip, thin sections did inhibit mildly, other than that no post processing was required. Images shown have excessive flashing cause of the warping.
+UFSH220 parts did warp weirdly a bit, expected that cause of post processing though, also had an oily sheen to it. Keep in mind this. Just looks like the points shrunk more than other parts. Silicone cured perfectly off rip, thin sections did inhibit mildly, other than that no post processing was required. Images shown have excessive flashing cause of the warping and only quick test parts.
 
