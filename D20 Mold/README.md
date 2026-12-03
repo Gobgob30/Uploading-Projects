@@ -30,5 +30,5 @@ UTR-8100 (translucent) printed exactly as modeled, expect my lacking tolerancing
 
 <img src="https://raw.githubusercontent.com/Gobgob30/Uploading-Projects/refs/heads/master/D20%20Mold/Renders/IMG_5866.jpg" alt="Ear Tips.jpg" height="500" style="display: inline; vertical-align: middle;">
 
-UFSH220 parts did warp weirdly a bit, expected that cause of post processing though, also had an oily sheen to it. Keep in mind this. Just looks like the points shrunk more than other parts. Silicone cured perfectly off rip, thin sections did inhibit mildly, but other than that works perfectly. Images shown have excessive flashing cause of the warping.
+UFSH220 parts did warp weirdly a bit, expected that cause of post processing though, also had an oily sheen to it. Keep in mind this. Just looks like the points shrunk more than other parts. Silicone cured perfectly off rip, thin sections did inhibit mildly, other than that no post processing was required. Images shown have excessive flashing cause of the warping.
 
