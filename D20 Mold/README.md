@@ -20,7 +20,7 @@ Standard Number Arrangement, can change this or any other property in the [onsha
 
 - 10x M3 screws, nuts, and washers
 
-### [justway.com](https://www.justway.com/) Sponsorship
+### [JUSTWAY](https://www.justway.com/) Sponsorship
 
 Parts were made to expectations. Everything seemed to have been sanded or and blasted in places. The part time was satifactory and I would order from them myself when applicable.
 
@@ -44,3 +44,5 @@ UFSH220 parts did warp weirdly a bit, expected that cause of post processing tho
 <img src="https://raw.githubusercontent.com/Gobgob30/Uploading-Projects/refs/heads/master/D20%20Mold/Renders/IMG_5871.jpg" alt="Ear Tips.jpg" height="500" style="display: inline; vertical-align: middle;">
 
 <img src="https://raw.githubusercontent.com/Gobgob30/Uploading-Projects/refs/heads/master/D20%20Mold/Renders/IMG_5872.jpg" alt="Ear Tips.jpg" height="500" style="display: inline; vertical-align: middle;">
+
+Overall I'd recommend sending parts in that you want made, parts are up good quality, just make sure your tolerances are within what's described on site. 
