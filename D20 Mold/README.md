@@ -22,7 +22,7 @@ Standard Number Arrangement, can change this or any other property in the [onsha
 
 ### [JUSTWAY](https://www.justway.com/) Sponsorship
 
-Parts were made to expectations. Everything seemed to have been sanded or and blasted in places. The part time was satifactory and I would order from them myself when applicable.
+Parts were made to expectations. Everything seemed to have been sanded or/and sandblasted in places. The part time was satisfactory and I would order from them myself when applicable.
 
 Parts came excellently packed and the fragile parts were packed even better. Covered 360 in foam and padded even more inside.
 
