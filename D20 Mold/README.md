@@ -26,7 +26,7 @@ Parts were made to expectations. Everything seemed to have been sanded or/and sa
 
 Tolerances for my home machine were really tight, .125 mm between printed parts\* and nuts/bolts, the parts didn't quite fit, recommend at least .25 mm. \* No tolerance between the mold lines, they were just split with no tolerancing, still functioned for all the parts.
 
-Parts came excellently packed and the fragile parts were packed even better. Covered 360 in foam and padded even more inside.
+Parts came excellently packed and the fragile parts were packed even better, covered 360 in foam and padded even more inside.
 
 <img src="https://raw.githubusercontent.com/Gobgob30/Uploading-Projects/refs/heads/master/D20%20Mold/Renders/IMG_5864.jpg" alt="Ear Tips.jpg" height="500" style="display: inline; vertical-align: middle;">
 
