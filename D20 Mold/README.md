@@ -1,6 +1,8 @@
 D20 Mold made by me, [molds produced and sponsored by justway.com](https://www.justway.com/)
 
-Simple mold for a 25 mm D20 silicone mold and retainer for said silicone mold. Was seeing mold made with huge chunks of silicone and masters, I figured this would be a bit more efficient silicone wise.
+Simple mold for a 25 mm D20 silicone mold and retainer for said silicone mold. 
+
+Was seeing mold made with huge chunks of silicone and small masters, I figured this would be a bit more efficient silicone wise.
 
 There is alignment notches in both the silicone mold and mold for the silicone mold, keeps the number patter the same.
 
@@ -12,11 +14,11 @@ Standard Number Arrangement, can change this or any other property in the [onsha
 
 #### Mold for the mold
 
-- 5x M2 screws, nuts, and washers
+- 10x M2 screws, nuts, and washers
 
 #### Mold Retainer
 
-- 5x M3 screws, nuts, and washers
+- 10x M3 screws, nuts, and washers
 
 ### [justway.com](https://www.justway.com/) Sponsorship
 
@@ -37,7 +39,7 @@ UTR-8100 (translucent) printed exactly as modeled, expect my lacking tolerancing
 
 <img src="https://raw.githubusercontent.com/Gobgob30/Uploading-Projects/refs/heads/master/D20%20Mold/Renders/IMG_5866.jpg" alt="Ear Tips.jpg" height="500" style="display: inline; vertical-align: middle;">
 
-UFSH220 parts did warp weirdly a bit, expected that cause of post processing though, also had an oily sheen to it. Keep in mind this. Just looks like the points shrunk more than other parts. Silicone cured perfectly off rip, thin sections did inhibit mildly, other than that no post processing was required. Images shown have excessive flashing cause of the warping and only quick test parts.
+UFSH220 parts did warp weirdly a bit, expected that cause of post processing though, also had an oily sheen to it. Keep in mind this. Just looks like the points shrunk more than other parts. Sirya tech & SmoothOn Smooth Sil silicone cured perfectly off rip, thin sections did inhibit mildly, other than that no post processing was required. Images shown have excessive flashing cause of the warping and only quick test parts.
 
 <img src="https://raw.githubusercontent.com/Gobgob30/Uploading-Projects/refs/heads/master/D20%20Mold/Renders/IMG_5871.jpg" alt="Ear Tips.jpg" height="500" style="display: inline; vertical-align: middle;">
 
