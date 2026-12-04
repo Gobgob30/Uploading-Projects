@@ -4,7 +4,7 @@ Simple mold for a 25 mm D20 silicone mold and retainer for said silicone mold.
 
 Was seeing mold made with huge chunks of silicone and small masters, I figured this would be a bit more efficient silicone wise.
 
-There is alignment notches in both the silicone mold and mold for the silicone mold, keeps the number patter the same.
+There is alignment notches in both the silicone mold and mold for the silicone mold, keeps the number pattern the congruent to the model.
 
 Make sure you use a resin that's low contaminants or [treated in a special way](https://youtu.be/nFbTO97CyTY?t=50)
 
