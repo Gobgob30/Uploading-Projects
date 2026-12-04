@@ -45,4 +45,4 @@ UFSH220 parts did warp weirdly a bit, expected that cause of post processing tho
 
 <img src="https://raw.githubusercontent.com/Gobgob30/Uploading-Projects/refs/heads/master/D20%20Mold/Renders/IMG_5872.jpg" alt="Ear Tips.jpg" height="500" style="display: inline; vertical-align: middle;">
 
-Overall I'd recommend sending parts in that you want made, parts are up good quality, just make sure your tolerances are within what's described on site. 
+Overall I'd recommend sending parts in that you want made, parts are up good quality, just make sure your tolerances are within what's described on site. [Christmas coupons are available as well, if you want to test their services](https://www.justway.com/activity/christmas2026.html)!!
